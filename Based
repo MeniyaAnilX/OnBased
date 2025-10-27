@@ -1,0 +1,6 @@
+git clone https://github.com/<MeniyaAnilX>/<OnBased>.git
+cd <MeniyaAnilX>
+echo "Hello Base Builders" >> commit.txt
+git add .
+git commit -m "On Based"
+git push
